@@ -19,6 +19,7 @@
     <a class="logo" href="#top"><img src="assets/favicon.svg" alt="" width="28" height="28">Visual Explainer</a>
     <nav aria-label="페이지 이동">
       <a href="#topic">자동 생성</a>
+      <a href="#look">실사 느낌</a>
       <a href="#demos">예제 영상</a>
       <a href="#how">사용법</a>
       <a href="#voices">목소리</a>
@@ -33,11 +34,11 @@
         <h1>대본을 넣으면,<br><em>원리가 움직입니다.</em></h1>
         <p class="lead">주제 한 줄을 쓰면 AI가 대본과 장면별 3D 설계를 만듭니다. 직접 쓴 대본으로도 만들 수 있습니다. 한국어 나레이션과 단어 자막, 효과음까지 붙여 <strong>1080×1920 MP4</strong>로 내보냅니다.</p>
         <div class="cta">
-          <a class="button" href="https://github.com/cybereun/visual-explainer-site/releases/download/v1.3.0/Visual-Explainer-v1.3.0-windows.zip">
+          <a class="button" href="https://github.com/cybereun/visual-explainer-site/releases/download/v1.4.0/Visual-Explainer-v1.4.0-windows.zip">
             <span>Windows용 다운로드</span>
-            <small>v1.3.0 · ZIP 10.3MB</small>
+            <small>v1.4.0 · ZIP 10.6MB</small>
           </a>
-          <a class="button ghost" href="#topic"><span>결과 영상 보기</span><small>예제 5편</small></a>
+          <a class="button ghost" href="#topic"><span>결과 영상 보기</span><small>예제 6편</small></a>
         </div>
         <p class="req">필요한 것: Windows 10·11, Node.js 20 이상 (자연스러운 음성은 Python 3.9 이상, 주제 자동 생성은 AI 계정 또는 API 키)</p>
       </div>
@@ -66,7 +67,25 @@
       </div>
     </section>
 
-    <section id="demos">
+    <section id="look">
+      <div class="topic">
+        <figure>
+          <video src="assets/airplane.mp4" poster="assets/poster-airplane.jpg" controls playsinline preload="none"></video>
+        </figure>
+        <div>
+          <h2>실사 느낌과<br>움직이는 모델</h2>
+          <p class="sub">“비행기 창문은 왜 모서리가 둥글까?”를 실사 느낌으로 자동 생성한 영상입니다. 밝은 설명 화면과 실사 느낌 중에서 고르며, 이미 만든 영상에도 바꿔 적용할 수 있습니다.</p>
+          <ul class="points">
+            <li><b>빛과 질감</b>그림자, 금속과 유리의 반사, 표면 질감, 실내·야외·우주 배경을 넣습니다.</li>
+            <li><b>카메라 느낌</b>초점 밖이 흐려지고 밝은 곳이 번지며, 자막이 크게 한 마디씩 나옵니다.</li>
+            <li><b>움직이는 모델 28가지</b>사람, 우주인, 자동차, 비행기, 로켓, 행성, 총과 탄약, 건물, 톱니바퀴, 불꽃·연기·비 등을 AI가 골라 씁니다.</li>
+            <li><b>알아 두기</b>컴퓨터 그래픽이라 실제 촬영과는 다릅니다. 렌더 시간은 밝은 화면의 약 두 배입니다.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="demos" class="band">
       <h2>직접 쓴 대본으로 만든 예제</h2>
       <p class="sub">면진 건물과 얼음·물 예제 키트입니다. AI 연결 없이 동작하며, 프로그램에 들어 있는 프로젝트를 그대로 렌더했습니다.</p>
       <div class="demos">
@@ -89,7 +108,7 @@
       </div>
     </section>
 
-    <section id="effects" class="band">
+    <section id="effects">
       <h2>설명을 위한 효과 10가지</h2>
       <p class="sub">예제 키트에서 문장이 말하는 원리에 맞춰 고르는 동작입니다. 자동으로 고른 뒤 장면마다 바꿀 수 있습니다.</p>
       <ul class="effects">
@@ -106,27 +125,27 @@
       </ul>
     </section>
 
-    <section id="how">
+    <section id="how" class="band">
       <h2>만드는 순서</h2>
       <ol class="steps">
         <li><b>주제 또는 대본</b><span>새 프로젝트를 만들고 주제를 한 줄 씁니다. 대본이 있으면 한 줄에 한 장면씩 넣습니다.</span></li>
         <li><b>장면 만들기</b><span><em>쇼츠 만들기</em>를 누르면 MP4까지 이어서 만듭니다. 예제 키트는 <em>스토리보드 생성</em>을 누릅니다.</span></li>
-        <li><b>목소리와 수정</b><span>목소리를 고르고 문장, 제목, 장면 전환을 다듬은 뒤 나레이션을 만듭니다.</span></li>
-        <li><b>MP4 렌더</b><span>미리보기에서 본 그대로 세로 영상 파일이 나옵니다.</span></li>
+        <li><b>꾸미고 수정</b><span>화면 스타일과 목소리를 고르고 문장, 제목, 장면 전환을 다듬은 뒤 나레이션을 만듭니다.</span></li>
+        <li><b>렌더와 저장</b><span><em>MP4 렌더</em> 뒤 <em>MP4 다운로드</em>를 눌러 원하는 곳에 저장합니다.</span></li>
       </ol>
       <figure class="editor">
-        <img src="assets/editor.jpg" alt="왼쪽에 주제 입력, 가운데 미리보기, 오른쪽에 장면 목록이 있는 밝은 편집 화면" loading="lazy" width="1600" height="1000">
-        <figcaption>편집 화면 — 장면 하나만 재생하며 문장, 제목, 전환을 고칩니다.</figcaption>
+        <img src="assets/editor.jpg" alt="프로그램 창에 열린 밝은 편집 화면. 왼쪽에 주제 입력, 가운데 미리보기, 오른쪽에 장면 목록" loading="lazy" width="1600" height="1004">
+        <figcaption>프로그램 창의 편집 화면 — 장면 하나만 재생하며 문장, 제목, 전환을 고칩니다.</figcaption>
       </figure>
       <ul class="extras">
         <li><b>동작에 맞춘 효과음</b>부품이 내려앉는 순간, 얼음이 떠오르는 순간에 소리가 납니다.</li>
         <li><b>배경음 자동 조절</b>말할 때는 작아지고, 크기를 바꾸거나 끌 수 있습니다.</li>
-        <li><b>자막 3가지</b>검은 상자, 테두리 글자, 단어 카드. 말하는 단어가 강조됩니다.</li>
+        <li><b>자막 4가지</b>검은 상자, 테두리 글자, 단어 카드, 크게 한 마디씩. 말하는 단어가 강조됩니다.</li>
         <li><b>장면 전환 4가지</b>겹쳐 넘기기, 휙 밀기, 줌 인, 닦아내기.</li>
       </ul>
     </section>
 
-    <section id="voices" class="band">
+    <section id="voices">
       <h2>목소리 고르기</h2>
       <p class="sub">기본 음성은 바로 쓸 수 있고, 더 다양한 목소리는 설정 화면의 단추로 추가합니다.</p>
       <ol class="voices">
@@ -136,32 +155,32 @@
       </ol>
     </section>
 
-    <section id="download">
+    <section id="download" class="band">
       <h2>다운로드와 설치</h2>
       <div class="install">
         <ol>
           <li>ZIP 파일을 받아 <b>Google Drive·OneDrive 같은 동기화 폴더가 아닌 곳</b>(예: <code>C:\VisualExplainer</code>)에 압축을 풉니다.</li>
-          <li><code>Visual Explainer.exe</code>를 실행합니다. <a href="https://nodejs.org" rel="noopener">Node.js</a>가 없으면 창의 <b>Node.js 설치</b> 단추를 누릅니다. 처음 한 번은 구성 요소를 설치하느라 몇 분 걸리고, 이어서 편집 화면이 브라우저에 열립니다.</li>
+          <li><code>Visual Explainer.exe</code>를 실행합니다. <a href="https://nodejs.org" rel="noopener">Node.js</a>가 없으면 창의 <b>Node.js 설치</b> 단추를 누릅니다. 처음 한 번은 구성 요소를 설치하느라 몇 분 걸리고, 이어서 <b>프로그램 창</b>에 편집 화면이 열립니다. 창을 닫으면 종료됩니다.</li>
           <li><b>⚙ 설정</b>에서 쓸 AI를 설치하고 로그인합니다. 자연스러운 한국어 음성이 준비되지 않았다면 같은 화면에서 설치합니다.</li>
           <li>예제를 고른 뒤 <b>② 나레이션 생성</b> → <b>③ MP4 렌더</b>를 눌러 보거나, 새 프로젝트에 주제를 쓰고 <b>쇼츠 만들기</b>를 누릅니다. 새 버전은 프로그램을 켤 때 자동으로 설치됩니다.</li>
         </ol>
         <aside>
-          <a class="button" href="https://github.com/cybereun/visual-explainer-site/releases/download/v1.3.0/Visual-Explainer-v1.3.0-windows.zip">
+          <a class="button" href="https://github.com/cybereun/visual-explainer-site/releases/download/v1.4.0/Visual-Explainer-v1.4.0-windows.zip">
             <span>ZIP 다운로드</span>
-            <small>Visual Explainer v1.3.0 · 10.3MB</small>
+            <small>Visual Explainer v1.4.0 · 10.6MB</small>
           </a>
           <p><a href="https://github.com/cybereun/visual-explainer-site/releases">버전 기록</a></p>
-          <p class="hash">SHA-256<br><code>e0e913bcbc061e82d8ec94b8d74b20505fce067f1e05f821469bd3ee4dae4929</code></p>
+          <p class="hash">SHA-256<br><code>29cb0f336d071bfa0829372eb7e21ff220901f387e5e51f119566351a7019c2e</code></p>
         </aside>
       </div>
     </section>
 
-    <section class="band" id="notes">
+    <section id="notes">
       <h2>받기 전에 알아 두세요</h2>
       <div class="faq">
         <details open>
           <summary>아무 주제나 영상이 되나요?</summary>
-          <p>AI를 연결하고 <b>자동 생성</b> 키트를 쓰면 원하는 주제로 만들 수 있습니다. 3D 장면은 간단한 도형을 조합해 그리므로 사실적인 모습과는 다를 수 있습니다. AI가 쓴 대본과 그림은 틀릴 수 있으니 올리기 전에 확인하세요. <b>면진 건물</b>, <b>얼음과 물</b> 예제 키트는 그 두 주제에만 맞습니다.</p>
+          <p>AI를 연결하고 <b>자동 생성</b> 키트를 쓰면 원하는 주제로 만들 수 있습니다. 목록에 있는 사물은 정교한 모델로, 그 밖의 것은 도형을 조합해 그리므로 실제 모습과 다를 수 있습니다. AI가 쓴 대본과 그림은 틀릴 수 있으니 올리기 전에 확인하세요. <b>면진 건물</b>, <b>얼음과 물</b> 예제 키트는 그 두 주제에만 맞습니다.</p>
         </details>
         <details>
           <summary>인터넷이 필요한가요?</summary>
@@ -170,6 +189,10 @@
         <details>
           <summary>대본은 어디로 전송되나요?</summary>
           <p>AI로 장면을 만들면 주제와 대본이 고른 AI 서비스로 전송됩니다. 신경망 음성(선희·인준·현수)을 고르면 대본 문장이 Microsoft의 온라인 음성 서비스로 전송됩니다. 만든 음성을 상업적으로 쓰기 전에는 이용 조건을 직접 확인하세요. Qwen 목소리와 녹음한 목소리는 내 컴퓨터에서만 처리합니다.</p>
+        </details>
+        <details>
+          <summary>어떤 컴퓨터가 필요한가요?</summary>
+          <p>Windows 10·11입니다. 전용 창은 Windows의 Microsoft Edge WebView2를 사용하며, 없는 PC에서는 브라우저로 열립니다. 실사 느낌은 그래픽카드가 좋을수록 미리보기가 부드럽고 렌더가 빠릅니다.</p>
         </details>
         <details>
           <summary>1.0 버전을 쓰고 있어요</summary>
@@ -182,7 +205,7 @@
         <details>
           <summary>실행할 때 Windows 경고가 나옵니다</summary>
           <p>디지털 서명이 없는 실행 파일이라 Windows가 확인 창을 띄울 수 있습니다. 이 페이지에서 받은 파일인지, SHA-256 값이 같은지 확인한 뒤 실행하세요.</p>
-          <p><code>Get-FileHash .\Visual-Explainer-v1.3.0-windows.zip</code></p>
+          <p><code>Get-FileHash .\Visual-Explainer-v1.4.0-windows.zip</code></p>
         </details>
       </div>
     </section>
