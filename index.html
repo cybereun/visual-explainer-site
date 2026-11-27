@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual Explainer — 대본을 넣으면 원리가 움직이는 3D 설명 쇼츠</title>
+  <meta name="description" content="나레이션 대본을 3D 분해·단면·투시·물리 애니메이션 쇼츠(1080×1920 MP4)로 만드는 Windows 프로그램.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Visual Explainer — 대본을 넣으면, 원리가 움직입니다">
+  <meta property="og:description" content="문장마다 맞는 3D 동작을 골라 자막·음성·효과음까지 붙여 세로 설명 영상으로 만듭니다.">
+  <meta property="og:url" content="https://cybereun.github.io/visual-explainer-site/">
+  <meta property="og:image" content="https://cybereun.github.io/visual-explainer-site/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#top"><img src="assets/favicon.svg" alt="" width="28" height="28">Visual Explainer</a>
+    <nav aria-label="페이지 이동">
+      <a href="#demos">예제 영상</a>
+      <a href="#effects">효과</a>
+      <a href="#how">사용법</a>
+      <a href="#download" class="pill">다운로드</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Windows용 3D 설명 쇼츠 제작 프로그램</p>
+        <h1>대본을 넣으면,<br><em>원리가 움직입니다.</em></h1>
+        <p class="lead">문장마다 그 말이 설명하는 동작을 고릅니다. 잘라 보이고, 분해하고, 투시하고, 흔들어 비교합니다. 한국어 나레이션과 단어 자막, 효과음까지 붙여 <strong>1080×1920 MP4</strong>로 내보냅니다.</p>
+        <div class="cta">
+          <a class="button" href="https://github.com/cybereun/visual-explainer-site/releases/download/v1.0.0/Visual-Explainer-v1.0.0-windows.zip">
+            <span>Windows용 다운로드</span>
+            <small>v1.0.0 · ZIP 9.6MB</small>
+          </a>
+          <a class="button ghost" href="#demos"><span>결과 영상 보기</span><small>예제 4편</small></a>
+        </div>
+        <p class="req">필요한 것: Windows 10·11, Node.js 20 이상 (자연스러운 음성은 Python 3.9 이상)</p>
+      </div>
+      <figure class="phone">
+        <video id="hero-video" src="assets/seismic.mp4" poster="assets/poster-seismic.jpg" muted loop playsinline preload="metadata" aria-label="지진에도 버티는 건물 예제 영상"></video>
+        <button type="button" id="sound" aria-pressed="false">🔇 소리 켜기</button>
+        <figcaption>이 프로그램으로 렌더한 예제 영상</figcaption>
+      </figure>
+    </section>
+
+    <section id="demos" class="band">
+      <h2>대본 몇 줄이 이런 영상이 됩니다</h2>
+      <p class="sub">모두 프로그램에 들어 있는 예제 프로젝트를 그대로 렌더한 결과입니다.</p>
+      <div class="demos">
+        <figure>
+          <video src="assets/seismic.mp4" poster="assets/poster-seismic.jpg" controls playsinline preload="none"></video>
+          <figcaption><b>지진에도 버티는 건물</b><span>단면 → 분해 → 조립 → 지진파 → 흔들림 비교</span></figcaption>
+        </figure>
+        <figure>
+          <video src="assets/ice.mp4" poster="assets/poster-ice.jpg" controls playsinline preload="none"></video>
+          <figcaption><b>얼음은 왜 물에 뜰까?</b><span>단면 → 물 분자 → 육각 결정 → 분자 운동 → 부력</span></figcaption>
+        </figure>
+        <figure>
+          <video src="assets/seismic-plus.mp4" poster="assets/poster-seismic-plus.jpg" controls playsinline preload="none"></video>
+          <figcaption><b>면진 장치 속 비밀</b><span>발광 강조 → 투시 → 무게 흐름 → 그래프 → 비교</span></figcaption>
+        </figure>
+        <figure>
+          <video src="assets/ice-plus.mp4" poster="assets/poster-ice-plus.jpg" controls playsinline preload="none"></video>
+          <figcaption><b>겨울 호수의 비밀</b><span>수소 결합 → 격자 투시 → 밀도 그래프 → 호수 순환</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="effects">
+      <h2>설명을 위한 효과 10가지</h2>
+      <p class="sub">장식이 아니라, 문장이 말하는 원리를 보여 주는 동작입니다. 자동으로 고른 뒤 장면마다 바꿀 수 있습니다.</p>
+      <ul class="effects">
+        <li><img src="assets/fx-camera.jpg" alt="미니어처 건물을 내려다보는 장면" loading="lazy" width="360" height="640"><b>시네마틱 카메라</b><span>“왜”, “비밀” — 전체를 보여 주며 시선을 이끕니다.</span></li>
+        <li><img src="assets/fx-cutaway.jpg" alt="땅을 잘라 지층과 면진 장치를 보여 주는 장면" loading="lazy" width="360" height="640"><b>단면 절개</b><span>“잘라 보면” — 속에 숨은 구조를 드러냅니다.</span></li>
+        <li><img src="assets/fx-exploded.jpg" alt="면진 받침이 층별로 분해된 장면" loading="lazy" width="360" height="640"><b>분해와 조립</b><span>“번갈아 쌓아” — 부품을 나누고 다시 맞춥니다.</span></li>
+        <li><img src="assets/fx-particles.jpg" alt="지진파가 입자로 퍼지는 장면" loading="lazy" width="360" height="640"><b>입자 흐름</b><span>“밀려오면” — 파동과 분자의 움직임을 보여 줍니다.</span></li>
+        <li><img src="assets/fx-physics.jpg" alt="얼음이 물에 92퍼센트 잠겨 뜬 장면" loading="lazy" width="360" height="640"><b>물리 비교</b><span>“흔들”, “가벼워” — 운동방정식으로 계산해 움직입니다.</span></li>
+        <li><img src="assets/fx-xray.jpg" alt="건물이 투명해지고 기둥만 보이는 장면" loading="lazy" width="360" height="640"><b>투시 (X-ray)</b><span>“투명하게” — 겉은 흐리게, 중요한 것만 남깁니다.</span></li>
+        <li><img src="assets/fx-flow.jpg" alt="건물 무게가 기둥을 따라 흐르는 장면" loading="lazy" width="360" height="640"><b>흐름 경로</b><span>“타고 흘러” — 힘과 물이 지나는 길을 그립니다.</span></li>
+        <li><img src="assets/fx-highlight.jpg" alt="납 기둥만 밝게 강조한 장면" loading="lazy" width="360" height="640"><b>발광 강조</b><span>“핵심은” — 한 부분에만 빛을 모읍니다.</span></li>
+        <li><img src="assets/fx-chart.jpg" alt="물의 온도와 밀도 그래프" loading="lazy" width="360" height="640"><b>그래프</b><span>“그래프로” — 값이 그려지며 핵심 점을 짚습니다.</span></li>
+        <li><img src="assets/fx-compare.jpg" alt="면진 장치 유무에 따른 방 안을 위아래로 비교한 장면" loading="lazy" width="360" height="640"><b>전후 비교</b><span>“만약”, “있을 때” — 두 경우를 같은 시간에 나란히.</span></li>
+      </ul>
+    </section>
+
+    <section id="how" class="band">
+      <h2>만드는 순서</h2>
+      <ol class="steps">
+        <li><b>대본 입력</b><span>새 프로젝트를 만들고 제목·주제·대본을 씁니다. 한 줄이 한 장면입니다.</span></li>
+        <li><b>스토리보드 생성</b><span>문장의 뜻을 보고 효과·카메라·시작 단어·장면 전환을 정합니다.</span></li>
+        <li><b>나레이션 생성</b><span>한국어 음성을 만들고 단어 시각에 맞춰 동작과 자막, 효과음을 붙입니다.</span></li>
+        <li><b>MP4 렌더</b><span>미리보기에서 본 그대로 세로 영상 파일이 나옵니다.</span></li>
+      </ol>
+      <figure class="editor">
+        <img src="assets/editor.jpg" alt="왼쪽에 대본, 가운데 미리보기, 오른쪽에 장면 목록이 있는 편집 화면" loading="lazy" width="1600" height="1000">
+        <figcaption>편집 화면 — 장면 하나만 재생하며 효과, 카메라, 라벨을 고칩니다.</figcaption>
+      </figure>
+      <ul class="extras">
+        <li><b>동작에 맞춘 효과음</b>부품이 내려앉는 순간, 얼음이 떠오르는 순간에 소리가 납니다.</li>
+        <li><b>배경음 자동 조절</b>말할 때는 작아지고, 크기를 바꾸거나 끌 수 있습니다.</li>
+        <li><b>자막 3가지</b>검은 상자, 테두리 글자, 단어 카드. 말하는 단어가 강조됩니다.</li>
+        <li><b>장면 전환 4가지</b>겹쳐 넘기기, 휙 밀기, 줌 인, 닦아내기.</li>
+      </ul>
+    </section>
+
+    <section id="download">
+      <h2>다운로드와 설치</h2>
+      <div class="install">
+        <ol>
+          <li><a href="https://nodejs.org" rel="noopener">Node.js</a> 20 이상(LTS)을 설치합니다. 자연스러운 한국어 음성을 쓰려면 <a href="https://www.python.org" rel="noopener">Python</a> 3.9 이상도 설치합니다.</li>
+          <li>ZIP 파일을 받아 <b>Google Drive·OneDrive 같은 동기화 폴더가 아닌 곳</b>(예: <code>C:\VisualExplainer</code>)에 압축을 풉니다.</li>
+          <li><code>Visual Explainer.bat</code>을 더블클릭합니다. 처음 한 번은 구성 요소를 설치하느라 몇 분 걸리고, 이어서 편집 화면이 브라우저에 열립니다.</li>
+          <li>예제를 고른 뒤 <b>② 나레이션 생성</b> → <b>③ MP4 렌더</b>를 눌러 봅니다.</li>
+        </ol>
+        <aside>
+          <a class="button" href="https://github.com/cybereun/visual-explainer-site/releases/download/v1.0.0/Visual-Explainer-v1.0.0-windows.zip">
+            <span>ZIP 다운로드</span>
+            <small>Visual Explainer v1.0.0 · 9.6MB</small>
+          </a>
+          <p><a href="https://github.com/cybereun/visual-explainer-site/releases">버전 기록</a></p>
+          <p class="hash">SHA-256<br><code>d6b1e23c68851f53b6019ce735a11e4bd7499fb35c845bf8b825ccc856bd9680</code></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band" id="notes">
+      <h2>받기 전에 알아 두세요</h2>
+      <div class="faq">
+        <details open>
+          <summary>아무 주제나 영상이 되나요?</summary>
+          <p>아직은 아닙니다. 3D 모델 묶음이 <b>면진 건물</b>과 <b>얼음과 물</b> 두 가지입니다. 다른 주제의 대본을 넣으면 화면이 내용과 맞지 않습니다. 새 주제는 3D 모델을 코드로 추가해야 합니다.</p>
+        </details>
+        <details>
+          <summary>인터넷이 필요한가요?</summary>
+          <p>처음 설치, 첫 번째 영상 렌더(렌더용 브라우저를 한 번 내려받음), 신경망 음성 생성에 필요합니다. Windows 기본 음성(해미)은 인터넷 없이 만듭니다.</p>
+        </details>
+        <details>
+          <summary>대본은 어디로 전송되나요?</summary>
+          <p>신경망 음성(선희·인준·현수)을 고르면 대본 문장이 Microsoft의 온라인 음성 서비스로 전송됩니다. 만든 음성을 상업적으로 쓰기 전에는 이용 조건을 직접 확인하세요. 그 밖의 작업은 내 컴퓨터에서 이루어집니다.</p>
+        </details>
+        <details>
+          <summary>회사에서 써도 되나요?</summary>
+          <p>영상 엔진 <a href="https://remotion.dev/license" rel="noopener">Remotion</a>은 개인, 직원 3명 이하 회사, 비영리 단체는 무료이고, 그 밖의 회사는 회사 라이선스가 필요합니다. 사용한 구성 요소는 <a href="third-party-notices.html">오픈소스 고지</a>에 적었습니다.</p>
+        </details>
+        <details>
+          <summary>실행할 때 Windows 경고가 나옵니다</summary>
+          <p>디지털 서명이 없는 실행 파일이라 Windows가 확인 창을 띄울 수 있습니다. 이 페이지에서 받은 파일인지, SHA-256 값이 같은지 확인한 뒤 실행하세요.</p>
+          <p><code>Get-FileHash .\Visual-Explainer-v1.0.0-windows.zip</code></p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Visual Explainer · 만든이 <a href="https://github.com/cybereun" rel="noopener">cybereun</a></p>
+    <p><a href="third-party-notices.html">오픈소스 고지</a></p>
+  </footer>
+
+  <script>
+    (() => {
+      const hero = document.getElementById("hero-video");
+      const sound = document.getElementById("sound");
+      const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (calm) hero.controls = true;
+      else hero.play().catch(() => { hero.controls = true; });
+      sound.addEventListener("click", () => {
+        hero.muted = !hero.muted;
+        if (!hero.muted) { hero.currentTime = 0; hero.play(); }
+        sound.setAttribute("aria-pressed", String(!hero.muted));
+        sound.textContent = hero.muted ? "🔇 소리 켜기" : "🔊 소리 끄기";
+      });
+      // one voice at a time: starting a demo silences everything else
+      const videos = [...document.querySelectorAll("video")];
+      videos.forEach((v) => v.addEventListener("play", () => {
+        if (v === hero) return;
+        videos.forEach((o) => { if (o !== v && o !== hero) o.pause(); });
+        if (!hero.muted) sound.click();
+      }));
+    })();
+  </script>
+</body>
+</html>
