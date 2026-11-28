@@ -93,6 +93,9 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
 .topic { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 56px; align-items: center; }
 .topic video { width: 100%; aspect-ratio: 9 / 16; border-radius: 24px; background: #dfe8ef; }
 .topic .sub { margin-bottom: 28px; }
+.topic figure.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pair img { width: 100%; height: auto; border-radius: 16px; }
+@media (min-width: 761px) { #upload .topic { grid-template-columns: minmax(0, 440px) minmax(0, 1fr); } }
 .points, .voices { list-style: none; display: grid; gap: 18px; }
 .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .points li { font-size: 15px; color: var(--dim); border-top: 3px solid var(--orange); padding-top: 12px; }
@@ -122,6 +125,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
   .phone { max-width: 280px; }
   .install, .topic, .voices { grid-template-columns: 1fr; }
   .topic figure { justify-self: center; width: 100%; max-width: 280px; }
+  .topic figure.pair { max-width: 380px; }
   .effects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 460px) {
